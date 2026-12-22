@@ -1,0 +1,18 @@
+<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>The Last Secret</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<canvas id="sky" aria-hidden="true"></canvas><div class="fog" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<button id="sound" aria-pressed="false">आवाज बंद</button>
+<main>
+<section class="scene active"><div class="portal" aria-hidden="true"></div><h1>The Last Secret</h1><p>थोडंसं रहस्य. हजारो आठवणी. एक खूप खास व्यक्ती.</p><p class="big">स्वप्न आणि सत्य यांच्या मध्ये कुठेतरी...</p><p class="big late">काहीतरी खास तुझी वाट पाहतंय.</p><button class="btn late" data-next>अज्ञात जगात प्रवेश कर</button></section>
+<section class="scene"><div class="terminal"><div id="log" aria-live="polite"></div><progress id="bar" max="5" value="0"></progress></div><p class="big glitch" id="found" hidden>या गोष्टीत कोणीतरी खूप खास आलं आहे.</p><button class="btn" id="cont" data-next hidden>पुढे चल</button></section>
+<section class="scene"><h2>तीन रहस्ये</h2><p>तिन्ही उघड.</p><div class="cards" id="cards"></div><button class="btn" id="unlock" data-next hidden>आठवणींमध्ये चल</button></section>
+<section class="scene"><h2>आठवणींचं विश्व</h2><p>फोटो जवळून पाहण्यासाठी त्यावर टॅप कर.</p><div class="gallery" id="gallery"></div><button class="btn" data-next>रहस्याचा पाठलाग कर</button></section>
+<section class="scene"><h2>एखादी व्यक्ती खरंच खास कशामुळे होते, हे रहस्य सोडवशील?</h2><div id="answers" class="stack"></div><p class="big" id="reply" aria-live="polite"></p></section>
+<section class="scene"><div class="key" aria-hidden="true">⚿</div><p class="big">प्रत्येक रहस्याची एक किल्ली असते. प्रत्येक सुंदर गोष्टीची एक सुरुवात असते.</p><div class="stack"><label for="word">गुप्त शब्द</label><input id="word" autocomplete="off" autocapitalize="off"><button class="btn" id="try">किल्ली फिरव</button><p id="hint" aria-live="polite">संकेत: प्रत्येक गोष्टीला ही असते.</p><button class="link" data-next>हे कोडं सोडून पुढे जा</button></div></section>
+<section class="scene"><p class="big">तू सगळे संकेत शोधलेस. पण सर्वात सुंदर रहस्य अजून बाकी आहे.</p><div class="doorway" id="door" aria-hidden="true"><div class="leaf">ᚱ ✦ ᛉ<br>☽<br>ᛟ ✧ ᚨ</div></div><button class="btn" id="open">शेवटचा दरवाजा उघड</button></section>
+<section class="scene"><p class="big">काही रहस्ये तर्काने सोडवायची नसतात.</p><p class="big late">ती मनाने समजून घ्यायची असतात.</p><button class="heart late" id="heart" aria-label="चमकणाऱ्या हृदयाला स्पर्श कर">♥</button><p id="secret" aria-live="polite"></p></section>
+<section class="scene"><p class="big">तुझा दिवस खास करू इच्छिणाऱ्या कोणाकडून तरी एक छोटासा संदेश.</p><button class="envelope" id="env" aria-label="पत्र उघड"><span>♥</span></button><article id="letter" hidden></article><figure id="from"></figure><button class="btn" id="toReveal" data-next hidden>शेवटचं रहस्य पाहा</button></section>
+<section class="scene reveal"><div class="star" aria-hidden="true">✦</div><p id="count" aria-live="assertive"></p><div id="party" hidden></div></section>
+</main>
+<script src="js/config.js"></script><script src="js/sound.js"></script><script src="js/animations.js"></script><script src="js/gallery.js"></script><script src="js/navigation.js"></script><script src="js/main.js"></script>
+</body></html>
